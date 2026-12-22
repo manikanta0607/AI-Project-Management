@@ -1,4 +1,4 @@
-# TaskPilot AI Enterprise
+# AI Project Management Enterprise
 
 Independent multi-tenant project management and workforce intelligence platform.
 
